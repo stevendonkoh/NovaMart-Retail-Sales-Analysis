@@ -2,6 +2,37 @@
 
 ![NovaMart Dashboard](Dashboard/Dashboard.png)
 
+> **Portfolio project | Retail sales analytics | Ghana | 2025**
+>
+> An end-to-end analysis of 1,500 fictional retail transactions using Excel/Google Sheets, MySQL and Power BI.
+
+## Quick access
+
+- [Power BI dashboard (.pbix)](Dashboard/NovaMart%20Dashboard.pbix)
+- [Dashboard preview](Dashboard/Dashboard.png)
+- [Dashboard PDF export](Dashboard/NovaMart_Sales_Dashboard.pdf)
+- [Project case study (PDF)](results/NovaMart_Project_Case_Study.pdf)
+- [SQL analysis](sql/NovaMart_Retail_Analysis.sql)
+- [Analysis results (CSV)](results/NovaMart_Portfolio_Results.csv)
+- [Raw dataset](Data/NovaMart_Retail_Raw_Sales_Dataset.xlsx)
+- [Cleaned dataset](Data/NovaMart_retail_cleaned_sales_dataset.xlsx)
+
+## At a glance
+
+| Area | Summary |
+|---|---|
+| Business context | Fictional Ghanaian retail business |
+| Dataset | 1,500 transactions across 24 columns |
+| Tools | Excel/Google Sheets, MySQL, Power BI |
+| Workflow | Data cleaning → EDA → SQL analysis → dashboard → recommendations |
+| Key findings | Electronics led category revenue; HP Laptop led product revenue; Greater Accra led regional revenue |
+
+---
+
+
+
+![NovaMart Dashboard](Dashboard/Dashboard.png)
+
 ## 📖 Project Overview
 
 This project analyses retail sales and logistics data for **NovaMart**, a fictional retail company operating across Ghana.
