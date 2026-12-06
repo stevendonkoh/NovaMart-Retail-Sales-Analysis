@@ -510,3 +510,7 @@ NovaMart-Retail-Sales-Analysis/
 ```
 
 ---
+
+## Final Review and Submission Notes
+
+See [Final Validation and Limitations Review](docs/validation-and-limitations.md) for KPI definitions, validation notes, and interpretation limits. In particular, the transaction-only dataset does not contain a visits/leads denominator for a meaningful conversion-rate calculation.
