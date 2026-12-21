@@ -59,5 +59,3 @@ These definitions matter when comparing the cleaned row count, order count, retu
 - `sql/NovaMart_Retail_Analysis.sql` — MySQL analysis queries.
 - `results/NovaMart_Portfolio_Results.csv` — published query and KPI results.
 - `Dashboard/NovaMart Dashboard.pbix` — Power BI report.
-
-The CSV file is a results export, not an analytical tool.
