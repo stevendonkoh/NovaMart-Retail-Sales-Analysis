@@ -20,6 +20,13 @@ An independent analysis of **1,500 synthetic retail transactions** for NovaMart,
 | Business context | Fictional retail business operating across Ghana |
 | Tools | Microsoft Excel / Google Sheets, MySQL and Microsoft Power BI |
 
+## Project files
+
+- [Raw dataset](Data/NovaMart_Retail_Raw_Sales_Dataset.xlsx) and [cleaned dataset](Data/NovaMart_retail_cleaned_sales_dataset.xlsx)
+- [MySQL analysis](sql/NovaMart_Retail_Analysis.sql) and [published results](results/NovaMart_Portfolio_Results.csv)
+- [Power BI report](Dashboard/NovaMart%20Dashboard.pbix), [dashboard preview](Dashboard/Dashboard.png) and [PDF export](Dashboard/NovaMart_Sales_Dashboard.pdf)
+- [Detailed findings](docs/analysis-findings.md), [project methodology](docs/project-methodology.md), [data notes](docs/data-notes.md), [data dictionary](docs/data-dictionary.md) and [validation notes](docs/validation-and-limitations.md)
+
 ## Business problem
 
 A retail business needs to understand which products and categories generate the most revenue, how sales vary across customers and regions, and whether payment and delivery patterns point to areas that need attention.
